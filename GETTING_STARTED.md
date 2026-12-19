@@ -327,13 +327,16 @@ Set them in the terminal before the command: `export NAME=value` on Linux / macO
 
 ## 11. Citing
 
-If you use this code, please cite both the TC-CPL manuscript and the EV2Gym paper, whose
+If you use this code, please cite both the TC-CPL paper and the EV2Gym paper, whose
 simulator this repository extends:
 
 - D. Sajedi-Hosseini, Y. Fujisawa, S. Singh, L. Zhou, K. Fujisawa, S. Gros, M. Karimi and
   X. Shen, "Power Setpoint Tracking for Large-Scale EV Charging: Transformer-Constrained
-  Charging Policy Learning with Self-Tuning Constraint Prices," submitted to *IEEE Transactions
-  on Transportation Electrification*, 2026.
+  Charging Policy Learning with Self-Tuning Constraint Prices," *IEEE Transactions on
+  Transportation Electrification*, early access, 2026,
+  doi: [10.1109/TTE.2026.3765087](https://doi.org/10.1109/TTE.2026.3765087).
 - S. Orfanoudakis et al., EV2Gym, https://github.com/StavrosOrf/EV2Gym.
+
+The BibTeX entry is in the README, section [Citation](README.md#citation).
 
 Questions and problems: open an issue at https://github.com/danialsj77/TC-CPL/issues.

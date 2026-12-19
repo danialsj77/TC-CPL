@@ -11,19 +11,22 @@
   <a href="https://github.com/danialsj77/TC-CPL/raw/main/figs/policy_simulation.mp4">Download the full-quality video (MP4, 9 MB)</a>
 </p>
 
-Code, data and results for the manuscript **"Power Setpoint Tracking for Large-Scale EV
+Code, data and results for the paper **"Power Setpoint Tracking for Large-Scale EV
 Charging: Transformer-Constrained Charging Policy Learning with Self-Tuning
-Constraint Prices"**, submitted to *IEEE Transactions on Transportation
-Electrification*. Built on the [EV2Gym](https://github.com/StavrosOrf/EV2Gym)
-simulator.
+Constraint Prices"**, *IEEE Transactions on Transportation Electrification*
+(early access, 17 December 2026),
+[doi:10.1109/TTE.2026.3765087](https://doi.org/10.1109/TTE.2026.3765087).
+Preprint: [arXiv:2611.25965](https://arxiv.org/abs/2611.25965). Built on the
+[EV2Gym](https://github.com/StavrosOrf/EV2Gym) simulator.
 
 **Authors:** Daniyal Sajedi-Hosseini, Yoshihiko Fujisawa, Shubham Singh, Lei
-Zhou, Katsuki Fujisawa, Sebastien Gros, Mazaher Karimi, and Xun Shen.
+Zhou, Katsuki Fujisawa, Sébastien Gros, Mazaher Karimi, and Xun Shen.
 
 **Affiliations:** Daniyal Sajedi-Hosseini and Xun Shen, Tokyo University of
 Agriculture and Technology; Yoshihiko Fujisawa, Shubham Singh, Lei Zhou and
-Katsuki Fujisawa, Institute of Science Tokyo; Sebastien Gros, Norwegian
-University of Science and Technology; Mazaher Karimi, University of Vaasa.
+Katsuki Fujisawa, Institute of Science Tokyo; Sébastien Gros, Norwegian
+University of Science and Technology; Mazaher Karimi, University of Vaasa and
+Asia Pacific University of Technology and Innovation (APU).
 
 ---
 
@@ -316,9 +319,30 @@ results in this repository are its evaluation.
 
 </details>
 
+## Citation
+
+If you use this code, please cite the TC-CPL paper and the
+[EV2Gym](https://github.com/StavrosOrf/EV2Gym) paper, whose simulator this
+repository extends.
+
+```bibtex
+@article{sajedihosseini2026tccpl,
+  author  = {Sajedi-Hosseini, Daniyal and Fujisawa, Yoshihiko and Singh, Shubham and
+             Zhou, Lei and Fujisawa, Katsuki and Gros, S{\'e}bastien and
+             Karimi, Mazaher and Shen, Xun},
+  title   = {Power Setpoint Tracking for Large-Scale {EV} Charging:
+             Transformer-Constrained Charging Policy Learning with Self-Tuning
+             Constraint Prices},
+  journal = {IEEE Transactions on Transportation Electrification},
+  year    = {2026},
+  note    = {Early access},
+  doi     = {10.1109/TTE.2026.3765087}
+}
+```
+
 ## License
 
 MIT (see `LICENSE`). `ev2gym/` is a fork of
 [EV2Gym](https://github.com/StavrosOrf/EV2Gym) by Stavros Orfanoudakis et al.,
-under the same license. If you use this code, please cite both the EV2Gym
-paper and the TC-CPL manuscript (see [GETTING_STARTED.md, Section 11](GETTING_STARTED.md#11-citing)).
+under the same license. If you use this code, please cite both papers (see
+[Citation](#citation)).
